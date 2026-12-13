@@ -1,0 +1,51 @@
+Received: from mail-gateway.victim-corp.example (10.0.0.5) by mx.victim-corp.example with ESMTP; Mon, 08 Dec 2026 03:12:44 +0000
+Received: from unknown (HELO srv-4471.cheap-host.example) (203.0.113.57) by mail-gateway.victim-corp.example with SMTP; Mon, 08 Dec 2026 03:12:41 +0000
+Authentication-Results: mx.victim-corp.example;
+ spf=fail (sender IP is 203.0.113.57) smtp.mailfrom=paypa1-security.example;
+ dkim=none (message not signed);
+ dmarc=fail (p=reject) header.from=paypal.example
+Return-Path: <bounce@paypa1-security.example>
+Reply-To: <support-recovery@mail-helpdesk.example>
+From: "PayPal Security Team" <service@paypa1-security.example>
+To: customer@victim-corp.example
+Subject: URGENT: Your account has been limited - Verify within 24 hours!!
+Date: Mon, 08 Dec 2026 03:12:35 +0000
+Message-ID: <8f3a1c@srv-4471.cheap-host.example>
+X-Mailer: PHPMailer 5.2.1
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY123"
+
+--BOUNDARY123
+Content-Type: text/html; charset="UTF-8"
+
+<html>
+<body>
+<p>Dear Valued Customer,</p>
+
+<p>We have detected unusual activity on you account. For your security,
+your account has been <b>temporarily limited</b>.</p>
+
+<p><b>You must verify your identity within 24 hours or your account will be
+permanently suspended and funds may be lost.</b></p>
+
+<p>Please click the link below to confirm you information immediately:</p>
+
+<p><a href="http://paypa1-security.example/login/verify.php?id=88213">
+https://www.paypal.example/secure/verify-account</a></p>
+
+<p>We also attached a form. Open it and fill in your details to restore access.</p>
+
+<p>Failure to comply will result in legal action and permanent loss of access.</p>
+
+<p>Thank you for you cooperation.<br>
+PayPal Customer Service Dept.</p>
+</body>
+</html>
+
+--BOUNDARY123
+Content-Type: application/octet-stream; name="Account_Verification_Form.html.exe"
+Content-Disposition: attachment; filename="Account_Verification_Form.html.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHBsYWNlaG9sZGVyLiBOb3QgYSByZWFsIGF0dGFjaG1lbnQu
+--BOUNDARY123--
